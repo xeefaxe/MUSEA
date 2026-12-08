@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>MUSEA | Koleksi Pashmina Seni · Limited Edition</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="navbar">
+  <a class="logo" href="#top">MUSEA</a>
+  <nav aria-label="Navigasi Utama" id="navLinks">
+    <a href="#about" data-nav="about">About Us</a>
+    <a href="#koleksi" data-nav="koleksi">Koleksi</a>
+    <a href="#seniman" data-nav="seniman">Seniman</a>
+    <a href="#panduan" data-nav="panduan">Detail Produk</a>
+    <a href="#coming-soon" data-nav="coming-soon">Coming Soon</a>
+  </nav>
+  <button id="cartBtn" class="cartbtn" type="button" aria-label="Buka keranjang belanja">
+    Keranjang <span id="cartN">0</span>
+  </button>
+</header>
+
+<main id="home">
+  <!-- HERO EDITORIAL DENGAN 2 FOTO BERBEDA DARI KATALOG PRODUK -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">SEASON 1 · KOLEKSI BLOOM</p>
+        <h1>Keanggunan karya seni dalam <em>balutan pashmina</em></h1>
+        <p class="lead">
+          Pashmina berbahan viscose lembut yang diadaptasi dari lukisan asli seniman lokal Malang. 
+          Hadir dalam 3 pilihan motif eksklusif, diproduksi terbatas 50 lembar per motif tanpa cetak ulang.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#koleksi">Lihat Koleksi</a>
+          <a class="btn ghost" href="#about">About Us</a>
+        </div>
+        <div class="hero-highlights">
+          <span>Viscose Premium</span>
+          <span>•</span>
+          <span>Seri Terbatas 01–50</span>
+          <span>•</span>
+          <span>Kolaborasi Seniman Lokal</span>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" id="heroParallax">
+        <div class="hero-card main-card">
+          <img src="assets/hero-1.jpg" alt="Editorial pashmina viscose MUSEA">
+          <div class="floating-tag">
+            <strong>Wearable Art</strong>
+            <span>Season 1 · Bloom Edition</span>
+          </div>
+        </div>
+        <div class="hero-card side-card">
+          <img src="assets/hero-2.jpg" alt="Detail kain viscose dan sketsa lukisan bunga MUSEA">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT US (GAYA EDITORIAL SEPERTI SATTKA) -->
+  <section class="about-editorial" id="about">
+    <div class="wrap">
+      <div class="about-top reveal">
+        <span class="eyebrow">ABOUT US</span>
+        <h2 class="manifesto">
+          Menjembatani kanvas seniman lokal ke dalam <em>ruang keseharian yang hangat dan bermakna.</em>
+        </h2>
+      </div>
+
+      <div class="about-split reveal">
+        <div class="about-media">
+          <div class="about-frame">
+            <img id="aboutSlideImg" src="assets/model-2.jpg" alt="Koleksi Pashmina Seni MUSEA">
+          </div>
+          <div class="slide-dots" id="aboutDots" aria-label="Pilih tampilan editorial">
+            <button type="button" class="dot on" data-slide="0" aria-label="Tampilan 1"></button>
+            <button type="button" class="dot" data-slide="1" aria-label="Tampilan 2"></button>
+            <button type="button" class="dot" data-slide="2" aria-label="Tampilan 3"></button>
+          </div>
+        </div>
+
+        <div class="about-narrative">
+          <p class="about-kicker">CERITA DI BALIK MUSEA</p>
+          <p class="about-p">
+            <strong>MUSEA (Muse &amp; Seasonal Art Edition)</strong> lahir dari keyakinan bahwa karya seni tidak seharusnya hanya berhenti di dinding galeri. Kami menghadirkan pashmina berbahan viscose lembut sebagai media baru agar karya lukis seniman lokal dapat dikenakan, diceritakan, dan diapresiasi setiap hari.
+          </p>
+          <p class="about-p">
+            Setiap musimnya, MUSEA menggandeng pelukis lokal dengan tema visual yang berbeda. Melalui sistem produksi terbatas bernomor seri 01–50 tanpa cetak ulang, setiap helai pashmina menjaga nilai eksklusivitas sekaligus menjadi bentuk dukungan nyata bagi ekosistem seni rupa lokal.
+          </p>
+
+          <!-- TAB INTERAKTIF PILAR MEREK -->
+          <div class="pillar-tabs" role="tablist">
+            <button type="button" class="ptab on" data-pillar="0" role="tab">01. Karya Bernomor</button>
+            <button type="button" class="ptab" data-pillar="1" role="tab">02. Eksposur Seniman</button>
+            <button type="button" class="ptab" data-pillar="2" role="tab">03. Kemasan Perca</button>
+          </div>
+          <div class="pillar-panel" id="pillarPanel">
+            <h4>Edisi Terbatas 01–50 Tanpa Cetak Ulang</h4>
+            <p>Setiap lembar pashmina dilengkapi nomor seri autentik dan tidak akan diproduksi ulang setelah seluruh edisi pada musim tersebut habis terjual.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-metrics reveal">
+        <div class="metric">
+          <strong>50</strong>
+          <span>Lembar per Motif</span>
+        </div>
+        <div class="metric">
+          <strong>100%</strong>
+          <span>Adaptasi Lukisan Asli</span>
+        </div>
+        <div class="metric">
+          <strong>Rp7.500</strong>
+          <span>Royalti Langsung / Helai</span>
+        </div>
+        <div class="metric">
+          <strong>Viscose</strong>
+          <span>Ringan &amp; Sejuk Dipakai</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KATALOG & PEMESANAN -->
+  <section class="drop" id="koleksi">
+    <div class="wrap">
+      <div class="drophead reveal">
+        <div>
+          <p class="eyebrow">KATALOG SEASON 1</p>
+          <h2>Koleksi Bloom</h2>
+        </div>
+        <button class="btn ghost small" id="sim" type="button">Simulasi Antrean Stok</button>
+      </div>
+      <div class="prod reveal" id="prod"></div>
+    </div>
+  </section>
+
+  <!-- KOLABORATOR SEASON 1 (FOKUS EKSPOSUR SENIMAN LOKAL) -->
+  <section class="sec" id="seniman">
+    <div class="wrap artist-box reveal">
+      <div class="portrait-wrap">
+        <div class="portrait">
+          <img src="assets/pelukis.webp" style="opacity:0.25;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
+          <span>Foto Seniman</span>
+        </div>
+      </div>
+      <div class="artist-info">
+        <p class="eyebrow">KOLABORATOR SEASON 1</p>
+        <h2>Mengenal Pelukis Lokal di Balik Koleksi Bloom</h2>
+        <p>
+          Kolaborasi ini hadir sebagai ruang pamer berjalan bagi seniman lokal Malang agar karya dan identitas artistiknya dapat dikenal oleh masyarakat luas. Melalui setiap motif <strong>Bloom</strong>, goresan tangan sang pelukis diterjemahkan secara utuh ke atas kain viscose yang nyaman dikenakan sehari-hari.
+        </p>
+        <p>
+          Dengan memiliki koleksi ini, Anda tidak hanya mengenakan pashmina bernilai seni, tetapi juga turut memperluas eksposur serta memberikan apresiasi langsung bagi perjalanan berkarya seniman lokal.
+        </p>
+        <p class="muted">
+          Profil lengkap, kisah di balik lukisan, dan kontak portofolio seniman tercantum pada <strong>story card</strong> ber-QR code di dalam setiap kemasan.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMING SOON / SEASON 2 -->
+  <section class="soon" id="coming-soon">
+    <div class="wrap center reveal">
+      <div class="planet">
+        <img src="assets/teaser.webp" alt="Pratinjau Season 2">
+        <span>?</span>
+      </div>
+      <p class="eyebrow light">COMING SOON · SEASON 2</p>
+      <h2 class="catchy-title">A new artist, a new story.</h2>
+      <p class="lead catchy-sub">
+        Koleksi terbaru sedang kami persiapkan dengan konsep dan sentuhan yang berbeda. 
+        <strong>Something special is on its way!</strong>
+      </p>
+      <p class="curious-cta">Penasaran dengan koleksi selanjutnya?</p>
+      <div class="follow">
+        <a class="btn gold" href="https://www.instagram.com/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/>
+            <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+            <circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/>
+          </svg>
+          Ikuti Instagram MUSEA
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- HALAMAN DETAIL PRODUK -->
+<main id="panduan" hidden>
+  <section class="infohead">
+    <div class="wrap center">
+      <a class="back" href="#koleksi">← Kembali ke Koleksi</a>
+      <p class="eyebrow light">DETAIL PRODUK</p>
+      <h1>Spesifikasi &amp; Panduan Pemesanan</h1>
+      <p class="lead">Informasi lengkap mengenai bahan, ukuran, cara perawatan, serta alur pemesanan koleksi MUSEA.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap cards">
+      <article class="card">
+        <h3>Bahan &amp; Kualitas</h3>
+        <p>
+          Menggunakan kain <strong>viscose premium</strong> yang ringan, sejuk, dan mudah dibentuk. 
+          Motif dicetak menggunakan tinta tekstil berkualitas tinggi dengan jahitan tepi rapi (neci/obras halus). 
+          Setiap pembelian dilengkapi nomor seri 01–50, pouch kain perca, dan kartu cerita seniman.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>Dimensi Ukuran</h3>
+        <p>
+          <strong>75 × 175 cm.</strong> Ukuran ideal untuk berbagai gaya pemakaian, baik dililit rapi maupun dibiarkan menjuntai untuk menampilkan detail lukisan secara utuh.
+        </p>
+        <div class="size"><i></i><span>75 × 175 cm</span></div>
+      </article>
+
+      <article class="card">
+        <h3>Panduan Perawatan</h3>
+        <p>Kartu panduan perawatan disertakan dalam setiap paket:</p>
+        <ul>
+          <li>Cuci lembut menggunakan tangan dengan air dingin</li>
+          <li>Hindari memeras kain terlalu kuat</li>
+          <li>Jemur di tempat teduh dan setrika dengan suhu rendah</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Pengiriman &amp; Garansi</h3>
+        <p>Pengiriman dilakukan melalui ekspedisi reguler. Rincian ongkos kirim akan dikonfirmasi oleh admin melalui WhatsApp.</p>
+        <ul>
+          <li>Garansi penukaran apabila ditemukan cacat produksi</li>
+          <li>Dikemas aman menggunakan pouch pelindung</li>
+        </ul>
+      </article>
+
+      <article class="card wide">
+        <h3>Alur Pemesanan</h3>
+        <ol>
+          <li>Pilih motif yang diinginkan, tentukan jumlah, lalu klik <strong>Tambah ke Keranjang</strong>.</li>
+          <li>Klik <strong>Lanjut Checkout</strong> untuk mengunci stok Anda secara sementara selama 10 menit.</li>
+          <li>Lengkapi formulir data pengiriman dengan format yang sesuai.</li>
+          <li>Konfirmasi pesanan melalui WhatsApp admin untuk informasi ongkos kirim dan pembayaran (QRIS / Transfer Bank).</li>
+        </ol>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap center">
+    <div class="word">MUSEA</div>
+    <p class="tag">Koleksi Pashmina Seni · Limited Edition</p>
+    <div class="soc">
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+      <a id="waLink" href="#" target="_blank" rel="noopener">WhatsApp Admin</a>
+    </div>
+    <nav class="fnav" aria-label="Navigasi Footer">
+      <a href="#about">About Us</a>
+      <a href="#koleksi">Koleksi</a>
+      <a href="#seniman">Seniman</a>
+      <a href="#panduan">Detail Produk</a>
+      <a href="#coming-soon">Coming Soon</a>
+    </nav>
+    <p class="copy">
+      Wearable art pashmina kolaborasi seniman lokal Malang.<br>
+      Kelompok 4 · Kewirausahaan · Universitas Brawijaya · 2026
+    </p>
+  </div>
+</footer>
+
+<!-- TOAST NOTIFIKASI INTERAKTIF -->
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<!-- LIGHTBOX PREVIEW GAMBAR -->
+<div id="lightbox" class="lightbox" hidden>
+  <button type="button" class="close-btn lb-close" id="lbClose" aria-label="Tutup tampilan penuh">×</button>
+  <img id="lbImg" src="" alt="Pratinjau detail pashmina">
+  <p id="lbCaption"></p>
+</div>
+
+<!-- OVERLAY & DRAWER KERANJANG -->
+<div id="cartOverlay" class="cart-overlay" hidden></div>
+<aside id="cart" class="cart" aria-label="Keranjang Belanja" aria-hidden="true">
+  <div class="carthead">
+    <div>
+      <strong>Keranjang Belanja</strong>
+      <small>Periksa kembali pilihan motif Anda</small>
+    </div>
+    <button id="cartX" class="close-btn" type="button" aria-label="Tutup keranjang" title="Tutup">×</button>
+  </div>
+  <div id="cartBody" class="cart-body"></div>
+</aside>
+
+<!-- MODAL CHECKOUT / VALIDASI -->
+<div id="modal" class="modal" hidden></div>
+
+<script src="script.js"></script>
+</body>
+</html>
